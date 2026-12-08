@@ -1,0 +1,4 @@
+# インストール時のスクリプトは実行しない (なくても動く)
+allowBuilds:
+  esbuild: false
+  sharp: false
