@@ -1,0 +1,131 @@
+{
+  "title": "個人ブログを作った",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 1572,
+  "scenes": [
+    {
+      "id": "start",
+      "from": 0,
+      "duration": 336,
+      "lines": [
+        {
+          "text": "ふと思い立って個人ブログを作った。",
+          "cue": "idea",
+          "from": 15,
+          "duration": 61
+        },
+        {
+          "text": "もともと文章を書くのが得意じゃないのと、",
+          "cue": "poor",
+          "from": 83,
+          "duration": 71
+        },
+        {
+          "text": "あまり技術発信にも興味がなかったので、",
+          "cue": "nointerest",
+          "from": 156,
+          "duration": 74
+        },
+        {
+          "text": "今までブログ的なものを書いたことはなかった。",
+          "cue": "never",
+          "from": 233,
+          "duration": 74
+        }
+      ]
+    },
+    {
+      "id": "forget",
+      "from": 336,
+      "duration": 421,
+      "lines": [
+        {
+          "text": "が、最近は個人開発をしていて",
+          "cue": "dev",
+          "from": 15,
+          "duration": 81
+        },
+        {
+          "text": "「これ作ったときはいろいろ考えてた気がするけど、",
+          "cue": "think",
+          "from": 98,
+          "duration": 79
+        },
+        {
+          "text": "なに考えてたか忘れたな〜」と思うことが多くなってきて、",
+          "cue": "forgot",
+          "from": 180,
+          "duration": 110
+        },
+        {
+          "text": "備忘録みたいなものはあったほうがいいなとは思い始めていた。",
+          "cue": "memo",
+          "from": 292,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "from": 757,
+      "duration": 520,
+      "lines": [
+        {
+          "text": "あと最近は AI のおかげで",
+          "cue": "ai",
+          "from": 15,
+          "duration": 50
+        },
+        {
+          "text": "文章を書くハードルが下がってきているのも後押しになった気がする。",
+          "cue": "low",
+          "from": 67,
+          "duration": 106
+        },
+        {
+          "text": "文章の構成や校正(!)をサポートしてくれるというのと、",
+          "cue": "support",
+          "from": 180,
+          "duration": 108
+        },
+        {
+          "text": "巷に AI が書いた低品質な記事が溢れているので、",
+          "cue": "flood",
+          "from": 291,
+          "duration": 110
+        },
+        {
+          "text": "それよりはマシなものが書けるだろうという気持ちの部分。",
+          "cue": "better",
+          "from": 403,
+          "duration": 88
+        }
+      ]
+    },
+    {
+      "id": "grow",
+      "from": 1277,
+      "duration": 295,
+      "lines": [
+        {
+          "text": "技術的なものもそうでないものも、",
+          "cue": "both",
+          "from": 15,
+          "duration": 70
+        },
+        {
+          "text": "できるだけ気軽に書いていくぞという気持ち。",
+          "cue": "casual",
+          "from": 87,
+          "duration": 71
+        },
+        {
+          "text": "長続きするといいですね。",
+          "cue": "last",
+          "from": 165,
+          "duration": 47
+        }
+      ]
+    }
+  ]
+}

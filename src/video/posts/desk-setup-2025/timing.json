@@ -1,0 +1,477 @@
+{
+  "title": "デスク環境まとめ 2025年版",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 5726,
+  "scenes": [
+    {
+      "id": "intro",
+      "from": 0,
+      "duration": 448,
+      "lines": [
+        {
+          "text": "現在のデスクまわりの環境のまとめ。",
+          "cue": "start",
+          "from": 15,
+          "duration": 67
+        },
+        {
+          "text": "別に紹介したいという気持ちはないが、",
+          "cue": "no",
+          "from": 89,
+          "duration": 68
+        },
+        {
+          "text": "自分のための記録も兼ねて書く。",
+          "cue": "record",
+          "from": 160,
+          "duration": 55
+        },
+        {
+          "text": "書いているのは2026年だが、",
+          "cue": "y26",
+          "from": 221,
+          "duration": 64
+        },
+        {
+          "text": "まだ今年は始まったばかりなので",
+          "cue": "still",
+          "from": 287,
+          "duration": 60
+        },
+        {
+          "text": "2025年版ということにしておく。",
+          "cue": "y25",
+          "from": 349,
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "pc",
+      "from": 448,
+      "duration": 789,
+      "lines": [
+        {
+          "text": "PC：MacBook Pro 13インチ",
+          "cue": "item",
+          "from": 15,
+          "duration": 96
+        },
+        {
+          "text": "M1 が登場したのが2020年11月だったので、",
+          "cue": "m1",
+          "from": 126,
+          "duration": 103
+        },
+        {
+          "text": "結構早いタイミングで購入した。",
+          "cue": "early",
+          "from": 231,
+          "duration": 64
+        },
+        {
+          "text": "なんか性能が凄まじいと当時はめちゃくちゃ話題になっていた。",
+          "cue": "hype",
+          "from": 302,
+          "duration": 100
+        },
+        {
+          "text": "それほど重い作業をしないので、",
+          "cue": "light",
+          "from": 409,
+          "duration": 57
+        },
+        {
+          "text": "凄まじいほどの性能を実感したことはない。",
+          "cue": "feel",
+          "from": 468,
+          "duration": 80
+        },
+        {
+          "text": "当時はいろんなソフトウェアが動かなくて、",
+          "cue": "broke",
+          "from": 555,
+          "duration": 66
+        },
+        {
+          "text": "わちゃわちゃしていて楽しかった。",
+          "cue": "fun",
+          "from": 623,
+          "duration": 48
+        },
+        {
+          "text": "なんやかんやで落ち着いて今も普通に使っている。",
+          "cue": "now",
+          "from": 679,
+          "duration": 82
+        }
+      ]
+    },
+    {
+      "id": "monitor",
+      "from": 1237,
+      "duration": 882,
+      "lines": [
+        {
+          "text": "モニター：Dell S2721QS",
+          "cue": "item",
+          "from": 15,
+          "duration": 40
+        },
+        {
+          "text": "ディスプレイに関しては表示の細かさを重視しているので、",
+          "cue": "fine",
+          "from": 69,
+          "duration": 94
+        },
+        {
+          "text": "4Kの27インチを選んだ。",
+          "cue": "four",
+          "from": 165,
+          "duration": 59
+        },
+        {
+          "text": "USB Type-C での接続は非対応。",
+          "cue": "usb",
+          "from": 231,
+          "duration": 92
+        },
+        {
+          "text": "これはあとから考えると欲しかった気もするが、",
+          "cue": "want",
+          "from": 331,
+          "duration": 74
+        },
+        {
+          "text": "たしか対応しているモデルはプラス2万円くらいしたので、",
+          "cue": "plus",
+          "from": 407,
+          "duration": 93
+        },
+        {
+          "text": "まあコスパを考えると満足。",
+          "cue": "ok",
+          "from": 502,
+          "duration": 55
+        },
+        {
+          "text": "M1 MacBook との接続でやや不具合があり、",
+          "cue": "bug",
+          "from": 564,
+          "duration": 81
+        },
+        {
+          "text": "DisplayPort で接続していると画面がチカチカ点滅して使い物にならない。",
+          "cue": "dp",
+          "from": 647,
+          "duration": 147
+        },
+        {
+          "text": "HDMI なら問題ない。",
+          "cue": "hdmi",
+          "from": 801,
+          "duration": 53
+        }
+      ]
+    },
+    {
+      "id": "keyboard",
+      "from": 2119,
+      "duration": 985,
+      "lines": [
+        {
+          "text": "キーボード：NiZ Atom66",
+          "cue": "item",
+          "from": 15,
+          "duration": 104
+        },
+        {
+          "text": "静電容量無接点方式",
+          "cue": "cap",
+          "from": 133,
+          "duration": 59
+        },
+        {
+          "text": "コンパクトなサイズながら矢印キーがあるレイアウト",
+          "cue": "arrow",
+          "from": 201,
+          "duration": 84
+        },
+        {
+          "text": "有線・無線両対応",
+          "cue": "wire",
+          "from": 293,
+          "duration": 76
+        },
+        {
+          "text": "低価格、",
+          "cue": "cheap",
+          "from": 377,
+          "duration": 21
+        },
+        {
+          "text": "といった点が魅力的で購入した。",
+          "cue": "bought",
+          "from": 401,
+          "duration": 63
+        },
+        {
+          "text": "非常に満足して今まで使っているが、",
+          "cue": "happy",
+          "from": 470,
+          "duration": 68
+        },
+        {
+          "text": "最近は欲が出てきてもうちょっと静かなキーボードが欲しくなってきた。",
+          "cue": "quiet",
+          "from": 541,
+          "duration": 115
+        },
+        {
+          "text": "キーを押すときの音はさほど大きくないが、",
+          "cue": "press",
+          "from": 663,
+          "duration": 67
+        },
+        {
+          "text": "キーを離したときの跳ね返りの音が結構大きい。",
+          "cue": "release",
+          "from": 733,
+          "duration": 87
+        },
+        {
+          "text": "ちなみに今見たら ¥25,000 とかだったので",
+          "cue": "price",
+          "from": 827,
+          "duration": 76
+        },
+        {
+          "text": "当時からだいぶ値上がりしている。",
+          "cue": "up",
+          "from": 905,
+          "duration": 51
+        }
+      ]
+    },
+    {
+      "id": "arm",
+      "from": 3104,
+      "duration": 525,
+      "lines": [
+        {
+          "text": "モニターアーム：エルゴトロン LX",
+          "cue": "item",
+          "from": 15,
+          "duration": 90
+        },
+        {
+          "text": "安心のエルゴトロン。なにも不満はない。",
+          "cue": "safe",
+          "from": 119,
+          "duration": 81
+        },
+        {
+          "text": "デスクの天板が薄いので、",
+          "cue": "thin",
+          "from": 207,
+          "duration": 47
+        },
+        {
+          "text": "補強プレート的なものをかませる必要があった。",
+          "cue": "plate",
+          "from": 257,
+          "duration": 80
+        },
+        {
+          "text": "頻繁に動かすわけではないので、",
+          "cue": "still",
+          "from": 344,
+          "duration": 59
+        },
+        {
+          "text": "本当はもうちょっと安いものでも事足りるかもしれない。",
+          "cue": "cheap",
+          "from": 406,
+          "duration": 91
+        }
+      ]
+    },
+    {
+      "id": "desk",
+      "from": 3629,
+      "duration": 495,
+      "lines": [
+        {
+          "text": "昇降デスク：FlexiSpot E7",
+          "cue": "item",
+          "from": 15,
+          "duration": 100
+        },
+        {
+          "text": "安心の FlexiSpot。なにも不満はない。",
+          "cue": "safe",
+          "from": 129,
+          "duration": 91
+        },
+        {
+          "text": "脚のみ購入して、",
+          "cue": "legs",
+          "from": 228,
+          "duration": 37
+        },
+        {
+          "text": "天板はもともと使っていたものを流用している。",
+          "cue": "top",
+          "from": 267,
+          "duration": 82
+        },
+        {
+          "text": "重すぎて移動が困難なので、",
+          "cue": "heavy",
+          "from": 356,
+          "duration": 54
+        },
+        {
+          "text": "脚にカグスベールを挟んでいる。",
+          "cue": "slide",
+          "from": 412,
+          "duration": 55
+        }
+      ]
+    },
+    {
+      "id": "chair",
+      "from": 4124,
+      "duration": 877,
+      "lines": [
+        {
+          "text": "チェア：コストコ メッシュオフィスチェアー",
+          "cue": "item",
+          "from": 15,
+          "duration": 86
+        },
+        {
+          "text": "コストコのチェアが安くて機能性も良いらしいという噂を聞いて購入。",
+          "cue": "rumor",
+          "from": 116,
+          "duration": 117
+        },
+        {
+          "text": "コストコへのアクセスがなかったので",
+          "cue": "access",
+          "from": 239,
+          "duration": 57
+        },
+        {
+          "text": "メルカリで新品を購入した。",
+          "cue": "mer",
+          "from": 299,
+          "duration": 54
+        },
+        {
+          "text": "座り心地はたぶん良い気がするが、",
+          "cue": "sit",
+          "from": 360,
+          "duration": 60
+        },
+        {
+          "text": "そもそもちゃんと座っていられず",
+          "cue": "cant",
+          "from": 423,
+          "duration": 53
+        },
+        {
+          "text": "椅子の上であぐらをかいたりするのであんまりわからない。",
+          "cue": "agura",
+          "from": 478,
+          "duration": 83
+        },
+        {
+          "text": "背もたれに寄りかかるとガタっと音がする。",
+          "cue": "gata",
+          "from": 569,
+          "duration": 69
+        },
+        {
+          "text": "下のネジを締め直すとしばらくは大丈夫になるが、",
+          "cue": "screw",
+          "from": 644,
+          "duration": 86
+        },
+        {
+          "text": "そのうちまたガタついてくる。",
+          "cue": "again",
+          "from": 733,
+          "duration": 47
+        },
+        {
+          "text": "まあ気にしないことにすれば気にならない。",
+          "cue": "mind",
+          "from": 787,
+          "duration": 62
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "from": 5001,
+      "duration": 725,
+      "lines": [
+        {
+          "text": "PC は新しいのが欲しいが、",
+          "cue": "pc",
+          "from": 15,
+          "duration": 56
+        },
+        {
+          "text": "なにも困ってないので買い替えられない。",
+          "cue": "pcno",
+          "from": 74,
+          "duration": 61
+        },
+        {
+          "text": "モニターは USB Type-C で給電しながら接続できるやつが欲しいが、",
+          "cue": "mon",
+          "from": 142,
+          "duration": 160
+        },
+        {
+          "text": "別に困ってないので買い替えられない。",
+          "cue": "monno",
+          "from": 304,
+          "duration": 61
+        },
+        {
+          "text": "キーボードは静かなやつが欲しいが、",
+          "cue": "kb",
+          "from": 372,
+          "duration": 60
+        },
+        {
+          "text": "キーボードレイアウトが気に入っているので",
+          "cue": "kblike",
+          "from": 435,
+          "duration": 64
+        },
+        {
+          "text": "買い替え先が見当たらない。",
+          "cue": "kbno",
+          "from": 501,
+          "duration": 45
+        },
+        {
+          "text": "つまり、満足している。",
+          "cue": "sat",
+          "from": 560,
+          "duration": 53
+        },
+        {
+          "text": "おわり",
+          "cue": "fin",
+          "from": 627,
+          "duration": 16
+        }
+      ]
+    }
+  ]
+}

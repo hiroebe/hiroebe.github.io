@@ -1,0 +1,497 @@
+{
+  "title": "Bonsai SNS の紹介",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 6085,
+  "scenes": [
+    {
+      "id": "intro",
+      "from": 0,
+      "duration": 537,
+      "lines": [
+        {
+          "text": "趣味で Bonsai SNS という",
+          "cue": "name",
+          "from": 15,
+          "duration": 69
+        },
+        {
+          "text": "Web サービスを開発しているのでその紹介。",
+          "from": 86,
+          "duration": 91
+        },
+        {
+          "text": "いわゆる Twitter クローンで、",
+          "cue": "clone",
+          "from": 184,
+          "duration": 47
+        },
+        {
+          "text": "一般に公開するサービスとして",
+          "from": 234,
+          "duration": 62
+        },
+        {
+          "text": "特に目新しい機能があったりするわけではない。",
+          "from": 298,
+          "duration": 79
+        },
+        {
+          "text": "自分の気になっている技術などを",
+          "cue": "lab",
+          "from": 384,
+          "duration": 55
+        },
+        {
+          "text": "好き勝手に試す実験場になっている。",
+          "cue": "try",
+          "from": 441,
+          "duration": 68
+        }
+      ]
+    },
+    {
+      "id": "feature",
+      "from": 537,
+      "duration": 568,
+      "lines": [
+        {
+          "text": "PWA (Progressive Web App) として提供していて、",
+          "cue": "pwa",
+          "from": 15,
+          "duration": 118
+        },
+        {
+          "text": "モバイル端末でインストールすることで、",
+          "cue": "install",
+          "from": 135,
+          "duration": 63
+        },
+        {
+          "text": "できるだけネイティブアプリに近い",
+          "cue": "rich",
+          "from": 201,
+          "duration": 54
+        },
+        {
+          "text": "リッチな体験ができるように目指している。",
+          "from": 257,
+          "duration": 67
+        },
+        {
+          "text": "あと特徴としてはパスキーを使った認証を採用していて、",
+          "cue": "passkey",
+          "from": 330,
+          "duration": 101
+        },
+        {
+          "text": "パスワードによる認証は提供していない。",
+          "cue": "nopw",
+          "from": 434,
+          "duration": 71
+        },
+        {
+          "text": "パスワードレス。",
+          "cue": "less",
+          "from": 512,
+          "duration": 28
+        }
+      ]
+    },
+    {
+      "id": "why-name",
+      "from": 1105,
+      "duration": 353,
+      "lines": [
+        {
+          "text": "ちなみに Bonsai SNS という名前は、",
+          "cue": "why",
+          "from": 15,
+          "duration": 82
+        },
+        {
+          "text": "筆者が趣味としてコツコツ開発している様子を",
+          "cue": "grow",
+          "from": 100,
+          "duration": 81
+        },
+        {
+          "text": "盆栽に見立てて名付けたもの。",
+          "cue": "bonsai",
+          "from": 184,
+          "duration": 51
+        },
+        {
+          "text": "盆栽を投稿する SNS というわけではない。",
+          "cue": "not",
+          "from": 242,
+          "duration": 82
+        }
+      ]
+    },
+    {
+      "id": "title-stack",
+      "from": 1458,
+      "duration": 72,
+      "lines": [
+        {
+          "text": "技術構成",
+          "from": 15,
+          "duration": 28
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "from": 1530,
+      "duration": 755,
+      "lines": [
+        {
+          "text": "フロントエンドは React Router v7 の SPA モードを使っていて、",
+          "cue": "front",
+          "from": 15,
+          "duration": 160
+        },
+        {
+          "text": "バックエンドとの通信には GraphQL と Connect を採用している。",
+          "cue": "comm",
+          "from": 178,
+          "duration": 125
+        },
+        {
+          "text": "バックエンドは Go で書いていて、",
+          "cue": "go",
+          "from": 310,
+          "duration": 50
+        },
+        {
+          "text": "パスキー (WebAuthn) による認証は",
+          "cue": "auth",
+          "from": 363,
+          "duration": 43
+        },
+        {
+          "text": "go-webauthn を使って自前で実装している。",
+          "from": 409,
+          "duration": 79
+        },
+        {
+          "text": "OAuth 2.0 サーバーの構築には ory/hydra を使用している。",
+          "cue": "hydra",
+          "from": 494,
+          "duration": 128
+        },
+        {
+          "text": "画像の配信には imgproxy を使っている。",
+          "cue": "img",
+          "from": 630,
+          "duration": 96
+        }
+      ]
+    },
+    {
+      "id": "title-graphql",
+      "from": 2285,
+      "duration": 97,
+      "lines": [
+        {
+          "text": "Why GraphQL?",
+          "from": 15,
+          "duration": 53
+        }
+      ]
+    },
+    {
+      "id": "graphql",
+      "from": 2382,
+      "duration": 546,
+      "lines": [
+        {
+          "text": "GraphQL のスタイルに乗ることで",
+          "cue": "style",
+          "from": 15,
+          "duration": 58
+        },
+        {
+          "text": "フロントエンドの実装が楽になるのが良い。",
+          "from": 76,
+          "duration": 73
+        },
+        {
+          "text": "適切な ID をつけて適切なレスポンスを返せば",
+          "cue": "id",
+          "from": 156,
+          "duration": 92
+        },
+        {
+          "text": "Apollo Client がキャッシュという名の状態管理をやってくれるし、",
+          "cue": "cache",
+          "from": 251,
+          "duration": 117
+        },
+        {
+          "text": "コンポーネント単位で Fragment を定義することで",
+          "cue": "frag",
+          "from": 373,
+          "duration": 82
+        },
+        {
+          "text": "ViewModel にあたるものが生成される。",
+          "cue": "vm",
+          "from": 457,
+          "duration": 60
+        }
+      ]
+    },
+    {
+      "id": "title-connect",
+      "from": 2928,
+      "duration": 88,
+      "lines": [
+        {
+          "text": "Why Connect?",
+          "from": 15,
+          "duration": 44
+        }
+      ]
+    },
+    {
+      "id": "connect",
+      "from": 3016,
+      "duration": 740,
+      "lines": [
+        {
+          "text": "過去に gRPC-Web を見て",
+          "cue": "grpc",
+          "from": 15,
+          "duration": 58
+        },
+        {
+          "text": "「なんか思ったのと違う…」となった経験があったので、",
+          "cue": "hmm",
+          "from": 76,
+          "duration": 95
+        },
+        {
+          "text": "Connect for Web を見て",
+          "cue": "conn",
+          "from": 173,
+          "duration": 40
+        },
+        {
+          "text": "「欲しかったやつ！」と思って採用した。",
+          "cue": "want",
+          "from": 216,
+          "duration": 73
+        },
+        {
+          "text": "もともとは全部 Connect でやっていたが、",
+          "cue": "all",
+          "from": 296,
+          "duration": 62
+        },
+        {
+          "text": "途中で GraphQL を使いたくなったので、",
+          "from": 361,
+          "duration": 71
+        },
+        {
+          "text": "大部分は GraphQL に移行した。",
+          "cue": "move",
+          "from": 434,
+          "duration": 62
+        },
+        {
+          "text": "とはいえ一部で引き続き使っていて、",
+          "cue": "rest",
+          "from": 503,
+          "duration": 60
+        },
+        {
+          "text": "WebAuthn、Web Push あたりに関連する API は",
+          "cue": "two",
+          "from": 566,
+          "duration": 99
+        },
+        {
+          "text": "Connect で実装している。",
+          "from": 668,
+          "duration": 44
+        }
+      ]
+    },
+    {
+      "id": "title-pwa",
+      "from": 3756,
+      "duration": 99,
+      "lines": [
+        {
+          "text": "Why PWA?",
+          "from": 15,
+          "duration": 55
+        }
+      ]
+    },
+    {
+      "id": "pwa",
+      "from": 3855,
+      "duration": 634,
+      "lines": [
+        {
+          "text": "単にネイティブアプリを作って公開するパワーがないから。",
+          "cue": "power",
+          "from": 15,
+          "duration": 93
+        },
+        {
+          "text": "Flutter である程度動くものを作ったことはあるので",
+          "cue": "flutter",
+          "from": 115,
+          "duration": 86
+        },
+        {
+          "text": "実装はなんとかなるかもしれないが、",
+          "from": 203,
+          "duration": 61
+        },
+        {
+          "text": "Apple Developer Program の費用をケチっているというのもあり、",
+          "cue": "apple",
+          "from": 267,
+          "duration": 104
+        },
+        {
+          "text": "そのあたり含めてパワーが足りない。",
+          "cue": "lack",
+          "from": 373,
+          "duration": 57
+        },
+        {
+          "text": "あとは Web の新しめの技術を駆使して",
+          "cue": "web",
+          "from": 437,
+          "duration": 85
+        },
+        {
+          "text": "リッチな体験を作るのが楽しいというのもある。",
+          "cue": "fun",
+          "from": 525,
+          "duration": 81
+        }
+      ]
+    },
+    {
+      "id": "title-deploy",
+      "from": 4489,
+      "duration": 108,
+      "lines": [
+        {
+          "text": "デプロイ構成",
+          "from": 15,
+          "duration": 31
+        },
+        {
+          "text": "こんな感じ。",
+          "from": 53,
+          "duration": 26
+        }
+      ]
+    },
+    {
+      "id": "deploy",
+      "from": 4597,
+      "duration": 1232,
+      "lines": [
+        {
+          "text": "CDN として Cloudflare CDN を使っていて、",
+          "cue": "cdn",
+          "from": 15,
+          "duration": 110
+        },
+        {
+          "text": "フロントエンドの静的ファイルは Cloudflare Workers で配信している。",
+          "cue": "workers",
+          "from": 127,
+          "duration": 128
+        },
+        {
+          "text": "バックエンドは Cloud Run に2つのサービスを立てていて、",
+          "cue": "run",
+          "from": 262,
+          "duration": 104
+        },
+        {
+          "text": "1つは GraphQL と Connect の API サーバーに",
+          "cue": "api",
+          "from": 369,
+          "duration": 105
+        },
+        {
+          "text": "ory/hydra をサイドカーとしてくっつけているもの、",
+          "cue": "hydra",
+          "from": 476,
+          "duration": 76
+        },
+        {
+          "text": "もう1つは imgproxy のサーバー。",
+          "cue": "img",
+          "from": 555,
+          "duration": 76
+        },
+        {
+          "text": "ユーザーが投稿した画像の保存には Cloud Storage を使っている。",
+          "cue": "gcs",
+          "from": 638,
+          "duration": 126
+        },
+        {
+          "text": "データベースは CockroachDB Serverless を採用している。",
+          "cue": "cdb",
+          "from": 771,
+          "duration": 131
+        },
+        {
+          "text": "名前はアレだが無料枠が大きくてありがたい。",
+          "cue": "free",
+          "from": 909,
+          "duration": 77
+        },
+        {
+          "text": "あとは図には入れていないが IaC として Terraform、",
+          "cue": "tf",
+          "from": 992,
+          "duration": 103
+        },
+        {
+          "text": "CI/CD として GitHub Actions を使っている。",
+          "cue": "ga",
+          "from": 1097,
+          "duration": 107
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "from": 5829,
+      "duration": 256,
+      "lines": [
+        {
+          "text": "とりあえず今回はここまで。",
+          "cue": "stop",
+          "from": 15,
+          "duration": 49
+        },
+        {
+          "text": "いくつか個々の話題については",
+          "cue": "topics",
+          "from": 71,
+          "duration": 52
+        },
+        {
+          "text": "別の記事で書いていくつもり。",
+          "from": 126,
+          "duration": 48
+        }
+      ]
+    }
+  ]
+}

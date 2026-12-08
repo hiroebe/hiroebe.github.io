@@ -1,0 +1,254 @@
+{
+  "title": "愛媛 vs 新潟 感想",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 3294,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 221,
+      "lines": [
+        {
+          "text": "明治安田Ｊ２・Ｊ３百年構想リーグ 第1節 愛媛 vs 新潟",
+          "cue": "card",
+          "from": 15,
+          "duration": 177
+        }
+      ]
+    },
+    {
+      "id": "m1a",
+      "from": 221,
+      "duration": 1148,
+      "lines": [
+        {
+          "text": "昨シーズンの悲しみに暮れているうちに、",
+          "cue": "sad",
+          "from": 15,
+          "duration": 68
+        },
+        {
+          "text": "気づいたら知らない名前のリーグが始まっていた。",
+          "cue": "league",
+          "from": 86,
+          "duration": 77
+        },
+        {
+          "text": "ピッチ外の情報はあまり追っていないので、",
+          "cue": "rules",
+          "from": 169,
+          "duration": 72
+        },
+        {
+          "text": "直前までレギュレーションとか全くわかっていなかった。",
+          "cue": "rules2",
+          "from": 244,
+          "duration": 88
+        },
+        {
+          "text": "というか今もあんまりわかってない。",
+          "cue": "still",
+          "from": 339,
+          "duration": 56
+        },
+        {
+          "text": "ほんとに秋春制に移行するんですね。",
+          "cue": "autumn",
+          "from": 402,
+          "duration": 77
+        },
+        {
+          "text": "オフシーズンは主力を何人か抜かれ、",
+          "cue": "off",
+          "from": 486,
+          "duration": 79
+        },
+        {
+          "text": "ワンチャン帰ってこないか…？と思ってた選手も",
+          "cue": "wait",
+          "from": 568,
+          "duration": 88
+        },
+        {
+          "text": "当然帰ってこず、悲しい気持ち…",
+          "from": 659,
+          "duration": 93
+        },
+        {
+          "text": "ただ有望そうな選手も何人か加入したし、",
+          "cue": "join",
+          "from": 759,
+          "duration": 79
+        },
+        {
+          "text": "なにより藤原奏哉の契約更新にはガッツポーズした。",
+          "cue": "guts",
+          "from": 841,
+          "duration": 126
+        },
+        {
+          "text": "昨シーズンは GK で相当に苦労したので、",
+          "cue": "gk",
+          "from": 974,
+          "duration": 90
+        },
+        {
+          "text": "新加入のバウマンには期待…！",
+          "cue": "hope",
+          "from": 1067,
+          "duration": 53
+        }
+      ]
+    },
+    {
+      "id": "m1b",
+      "from": 1369,
+      "duration": 1925,
+      "lines": [
+        {
+          "text": "ここから試合の感想。",
+          "cue": "here",
+          "from": 15,
+          "duration": 42
+        },
+        {
+          "text": "勝ったものの、内容はあまり良くなかった。",
+          "cue": "won",
+          "from": 64,
+          "duration": 83
+        },
+        {
+          "text": "立ち上がりにいきなり先制できたのは良かったが、",
+          "cue": "lead",
+          "from": 154,
+          "duration": 79
+        },
+        {
+          "text": "その後はずっと押されっぱなし。",
+          "cue": "pushed",
+          "from": 236,
+          "duration": 50
+        },
+        {
+          "text": "ここ数年やってきたようなショートパスをつなぐスタイルではなく、",
+          "cue": "short",
+          "from": 293,
+          "duration": 98
+        },
+        {
+          "text": "ロングボール中心で、",
+          "cue": "long",
+          "from": 394,
+          "duration": 39
+        },
+        {
+          "text": "ただ CF の若月が相手の CB に競り勝てないので",
+          "cue": "cf",
+          "from": 435,
+          "duration": 147
+        },
+        {
+          "text": "全く機能していなかった。",
+          "cue": "broken",
+          "from": 584,
+          "duration": 47
+        },
+        {
+          "text": "愛媛は足元の上手い選手が多くて、",
+          "cue": "feet",
+          "from": 638,
+          "duration": 66
+        },
+        {
+          "text": "狭いところでのショートパスで崩されかけてた。",
+          "cue": "tight",
+          "from": 707,
+          "duration": 72
+        },
+        {
+          "text": "が、バウマンという神がいたおかげで勝った。",
+          "cue": "god",
+          "from": 786,
+          "duration": 82
+        },
+        {
+          "text": "個々の選手としては",
+          "cue": "squad",
+          "from": 875,
+          "duration": 35
+        },
+        {
+          "text": "バウマンは神",
+          "cue": "p1",
+          "from": 918,
+          "duration": 28
+        },
+        {
+          "text": "藤原奏哉は今年も藤原奏哉でよかった",
+          "cue": "p2",
+          "from": 952,
+          "duration": 120
+        },
+        {
+          "text": "マテウス・モラエスは個であれこれできるので武器になるが、",
+          "cue": "p3",
+          "from": 1079,
+          "duration": 114
+        },
+        {
+          "text": "守備が雑なのが困る",
+          "cue": "rough",
+          "from": 1196,
+          "duration": 42
+        },
+        {
+          "text": "ブーダは個人的に応援しているんだが、",
+          "cue": "p4",
+          "from": 1245,
+          "duration": 65
+        },
+        {
+          "text": "パフォーマンスは悪かった（今節というか昨シーズン終盤から…）",
+          "from": 1313,
+          "duration": 131
+        },
+        {
+          "text": "愛媛の日野が上手かった",
+          "cue": "p5",
+          "from": 1451,
+          "duration": 43
+        },
+        {
+          "text": "バウマンは神",
+          "cue": "p6",
+          "from": 1501,
+          "duration": 28
+        },
+        {
+          "text": "内容が悪かったとはいえ、勝てたのはとても大きい！",
+          "cue": "big",
+          "from": 1535,
+          "duration": 100
+        },
+        {
+          "text": "思えば久しぶりすぎる勝利。",
+          "cue": "longtime",
+          "from": 1642,
+          "duration": 53
+        },
+        {
+          "text": "今年はこれをもっと味わいたい。",
+          "cue": "taste",
+          "from": 1702,
+          "duration": 53
+        },
+        {
+          "text": "今シーズンも頑張っていきましょう。バウマン。",
+          "cue": "go",
+          "from": 1762,
+          "duration": 80
+        }
+      ]
+    }
+  ]
+}

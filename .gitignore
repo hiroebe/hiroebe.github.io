@@ -4,6 +4,8 @@ dist/
 .astro/
 # astro-d2 generated diagrams
 public/d2/
+# video voices and stills
+.cache/
 
 # dependencies
 node_modules/

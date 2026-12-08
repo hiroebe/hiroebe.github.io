@@ -1,0 +1,176 @@
+{
+  "title": "讃岐 vs 新潟 感想",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 2280,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 220,
+      "lines": [
+        {
+          "text": "明治安田Ｊ２・Ｊ３百年構想リーグ 第3節 讃岐 vs 新潟",
+          "cue": "card",
+          "from": 15,
+          "duration": 176
+        }
+      ]
+    },
+    {
+      "id": "m3a",
+      "from": 220,
+      "duration": 1123,
+      "lines": [
+        {
+          "text": "勝利。",
+          "cue": "won",
+          "from": 15,
+          "duration": 17
+        },
+        {
+          "text": "ただし 3-0 のスコアを手放しで喜べるような内容ではなかった。",
+          "cue": "but",
+          "from": 41,
+          "duration": 131
+        },
+        {
+          "text": "ボールを持ったら基本は前線にロングボール、",
+          "cue": "lb",
+          "from": 179,
+          "duration": 72
+        },
+        {
+          "text": "ただ前線の若月は競り勝つような選手じゃないし、",
+          "from": 254,
+          "duration": 108
+        },
+        {
+          "text": "中盤もセカンドボールを拾えない。",
+          "cue": "second",
+          "from": 365,
+          "duration": 59
+        },
+        {
+          "text": "ここ数年、執着と言っていいほど",
+          "cue": "style",
+          "from": 431,
+          "duration": 74
+        },
+        {
+          "text": "常に自分たちのスタイルを貫く姿勢を見てきたので、",
+          "cue": "keep",
+          "from": 508,
+          "duration": 93
+        },
+        {
+          "text": "今シーズンは3試合やってスタイル的なものが",
+          "cue": "fog",
+          "from": 603,
+          "duration": 81
+        },
+        {
+          "text": "全然見えないのがなんというか…",
+          "cue": "hidden",
+          "from": 685,
+          "duration": 71
+        },
+        {
+          "text": "一般的なチームって普通こんなもんだっけ…？",
+          "cue": "normal",
+          "from": 762,
+          "duration": 93
+        },
+        {
+          "text": "個も別に全体として圧倒しているわけではないが、",
+          "cue": "ko",
+          "from": 862,
+          "duration": 102
+        },
+        {
+          "text": "それでも要所の個のクオリティのおかげで勝っているという感じ。",
+          "cue": "ko2",
+          "from": 967,
+          "duration": 128
+        }
+      ]
+    },
+    {
+      "id": "m3b",
+      "from": 1343,
+      "duration": 937,
+      "lines": [
+        {
+          "text": "マテウス・モラエスは相変わらず上手くて、",
+          "cue": "mo",
+          "from": 15,
+          "duration": 79
+        },
+        {
+          "text": "股抜きとか",
+          "cue": "nutmeg",
+          "from": 97,
+          "duration": 24
+        },
+        {
+          "text": "シャペウみたいなやんちゃなプレーが目立つけど、",
+          "cue": "chapeu",
+          "from": 122,
+          "duration": 67
+        },
+        {
+          "text": "トラップとかの基本技術も高い。",
+          "cue": "trap",
+          "from": 192,
+          "duration": 56
+        },
+        {
+          "text": "今日のゴールもシンプルなワントラップからのシュートだけど、",
+          "cue": "aim",
+          "from": 255,
+          "duration": 87
+        },
+        {
+          "text": "ああいうのを狙ったとおりにやれる選手は",
+          "cue": "few",
+          "from": 344,
+          "duration": 65
+        },
+        {
+          "text": "このあたりにはあまりいない。",
+          "from": 412,
+          "duration": 44
+        },
+        {
+          "text": "あとはバウマンのセービングは今日も安定していた。",
+          "cue": "save",
+          "from": 463,
+          "duration": 80
+        },
+        {
+          "text": "前節のことは忘れて毎試合無失点お願いします。",
+          "cue": "zero",
+          "from": 551,
+          "duration": 120
+        },
+        {
+          "text": "内容が気になるが、それはそれとして",
+          "cue": "habit",
+          "from": 678,
+          "duration": 78
+        },
+        {
+          "text": "勝ち癖をつけるのは非常に大事。",
+          "cue": "stamp",
+          "from": 758,
+          "duration": 62
+        },
+        {
+          "text": "次も勝つぞ〜",
+          "cue": "next",
+          "from": 827,
+          "duration": 28
+        }
+      ]
+    }
+  ]
+}

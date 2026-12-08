@@ -1,0 +1,183 @@
+{
+  "title": "今治 vs 新潟 感想",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 2483,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 222,
+      "lines": [
+        {
+          "text": "明治安田Ｊ２・Ｊ３百年構想リーグ 第4節 今治 vs 新潟",
+          "cue": "card",
+          "from": 15,
+          "duration": 179
+        }
+      ]
+    },
+    {
+      "id": "m4a",
+      "from": 222,
+      "duration": 1193,
+      "lines": [
+        {
+          "text": "前節に続いてのもやもや勝利。",
+          "cue": "moya",
+          "from": 15,
+          "duration": 61
+        },
+        {
+          "text": "1点目の小野→島村→藤原→小野の崩しはきれいだった。",
+          "cue": "chain",
+          "from": 83,
+          "duration": 154
+        },
+        {
+          "text": "ああいう縦パスの引き出し方は小野らしい。",
+          "cue": "ono",
+          "from": 244,
+          "duration": 83
+        },
+        {
+          "text": "個人的にはチームとしてこういう形を狙っていってほしいが…",
+          "cue": "team",
+          "from": 334,
+          "duration": 117
+        },
+        {
+          "text": "そういうスタイルではないっぽいというのはもうわかっている。",
+          "cue": "team2",
+          "from": 458,
+          "duration": 87
+        },
+        {
+          "text": "2点目の PK に繋がった落合のドリブルもよかった。",
+          "cue": "drib",
+          "from": 552,
+          "duration": 111
+        },
+        {
+          "text": "キッカーが藤原だったのは意外。",
+          "cue": "kicker",
+          "from": 670,
+          "duration": 57
+        },
+        {
+          "text": "たぶんそういう決まりなんだろうけど、",
+          "cue": "rule",
+          "from": 734,
+          "duration": 55
+        },
+        {
+          "text": "戦術的な決まりは全然ないくせに",
+          "cue": "rule2",
+          "from": 791,
+          "duration": 68
+        },
+        {
+          "text": "PK のキッカーだけは決まってるんですね…みたいな気持ちになった。",
+          "from": 861,
+          "duration": 117
+        },
+        {
+          "text": "もちろん藤原が蹴ること自体には一切文句はない。",
+          "cue": "fine",
+          "from": 985,
+          "duration": 108
+        },
+        {
+          "text": "落合は不服そうにしてて良かった(?)",
+          "cue": "pout",
+          "from": 1100,
+          "duration": 64
+        }
+      ]
+    },
+    {
+      "id": "m4n",
+      "from": 1415,
+      "duration": 661,
+      "lines": [
+        {
+          "text": "気になった部分だと、森、島村、笠井はファールが多すぎる。",
+          "cue": "foul",
+          "from": 15,
+          "duration": 152
+        },
+        {
+          "text": "別にクレバーなファールというわけでもないし、",
+          "from": 174,
+          "duration": 70
+        },
+        {
+          "text": "単に守備が雑。",
+          "cue": "rough",
+          "from": 247,
+          "duration": 33
+        },
+        {
+          "text": "モラエスも訳わからんカードもらうし、",
+          "cue": "card",
+          "from": 287,
+          "duration": 77
+        },
+        {
+          "text": "ああいうのやめてほしい。",
+          "cue": "stop",
+          "from": 367,
+          "duration": 40
+        },
+        {
+          "text": "守備に関しては、まあ相手の攻撃のクオリティが…という話はあるが、",
+          "cue": "zero",
+          "from": 414,
+          "duration": 161
+        },
+        {
+          "text": "ちゃんと無失点なのは素晴らしい。",
+          "cue": "zero2",
+          "from": 577,
+          "duration": 55
+        }
+      ]
+    },
+    {
+      "id": "m4b",
+      "from": 2076,
+      "duration": 407,
+      "lines": [
+        {
+          "text": "ゲリアのクロス跳ね返し性能が高いので、",
+          "cue": "wall",
+          "from": 15,
+          "duration": 72
+        },
+        {
+          "text": "それにだいぶ助けられている感がある。",
+          "cue": "help",
+          "from": 90,
+          "duration": 60
+        },
+        {
+          "text": "連勝の喜びと、",
+          "cue": "joy",
+          "from": 157,
+          "duration": 37
+        },
+        {
+          "text": "内容に対するもやもや。",
+          "cue": "fog",
+          "from": 197,
+          "duration": 46
+        },
+        {
+          "text": "全部勝てば文句はないので次も勝ちましょう。",
+          "cue": "all",
+          "from": 250,
+          "duration": 74
+        }
+      ]
+    }
+  ]
+}

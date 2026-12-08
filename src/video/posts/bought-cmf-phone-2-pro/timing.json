@@ -1,0 +1,534 @@
+{
+  "title": "CMF Phone 2 Pro を買った",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 5949,
+  "scenes": [
+    {
+      "id": "bought",
+      "from": 0,
+      "duration": 656,
+      "lines": [
+        {
+          "text": "買った。",
+          "cue": "buy",
+          "from": 15,
+          "duration": 17
+        },
+        {
+          "text": "それまではしばらく Google Pixel 7 を使っていて、",
+          "cue": "pixel",
+          "from": 53,
+          "duration": 102
+        },
+        {
+          "text": "もう最新は Pixel 10 が出てるし",
+          "cue": "ten",
+          "from": 157,
+          "duration": 64
+        },
+        {
+          "text": "新しくしたいな〜という気持ちはあったが、",
+          "cue": "want",
+          "from": 223,
+          "duration": 85
+        },
+        {
+          "text": "ここ数年は新しい機種が発表されても",
+          "cue": "years",
+          "from": 315,
+          "duration": 75
+        },
+        {
+          "text": "以前ほどのワクワクは感じなくなっていた。",
+          "cue": "flat",
+          "from": 392,
+          "duration": 70
+        },
+        {
+          "text": "機種がおもしろくなくなったのか、年をとってしまったのか…",
+          "cue": "old",
+          "from": 470,
+          "duration": 101
+        },
+        {
+          "text": "（たぶんどっちも）",
+          "cue": "both",
+          "from": 582,
+          "duration": 45
+        }
+      ]
+    },
+    {
+      "id": "case",
+      "from": 656,
+      "duration": 523,
+      "lines": [
+        {
+          "text": "ただ最近 Pixel 7 のケースが壊れ始めてしまって、",
+          "cue": "crack",
+          "from": 15,
+          "duration": 111
+        },
+        {
+          "text": "ケースを新しくしたい…がケースもそんなに安くないし、",
+          "cue": "price",
+          "from": 130,
+          "duration": 123
+        },
+        {
+          "text": "今から Pixel 7 のケースを買うのもなんか嫌…",
+          "cue": "nah",
+          "from": 257,
+          "duration": 83
+        },
+        {
+          "text": "いっそこのタイミングで新しい端末を買うか…？",
+          "cue": "idea",
+          "from": 347,
+          "duration": 96
+        },
+        {
+          "text": "みたいなことを考えていた。",
+          "cue": "think",
+          "from": 447,
+          "duration": 47
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "from": 1179,
+      "duration": 584,
+      "lines": [
+        {
+          "text": "これまで使ってきたスマホは",
+          "cue": "start",
+          "from": 15,
+          "duration": 49
+        },
+        {
+          "text": "iPhone 4S",
+          "cue": "p0",
+          "from": 69,
+          "duration": 33
+        },
+        {
+          "text": "iPhone 5c",
+          "cue": "p1",
+          "from": 105,
+          "duration": 35
+        },
+        {
+          "text": "iPhone 6s",
+          "cue": "p2",
+          "from": 142,
+          "duration": 38
+        },
+        {
+          "text": "Galaxy S8",
+          "cue": "p3",
+          "from": 183,
+          "duration": 37
+        },
+        {
+          "text": "Galaxy S10",
+          "cue": "p4",
+          "from": 222,
+          "duration": 32
+        },
+        {
+          "text": "Google Pixel 5",
+          "cue": "p5",
+          "from": 257,
+          "duration": 37
+        },
+        {
+          "text": "Google Pixel 7",
+          "cue": "p6",
+          "from": 297,
+          "duration": 35
+        },
+        {
+          "text": "という感じ。",
+          "cue": "done",
+          "from": 338,
+          "duration": 26
+        },
+        {
+          "text": "最近の機種にはあまり魅力を感じていなくて、",
+          "cue": "dull",
+          "from": 371,
+          "duration": 83
+        },
+        {
+          "text": "そのわりに価格はめっちゃ高い。",
+          "cue": "high",
+          "from": 457,
+          "duration": 53
+        },
+        {
+          "text": "あまり欲しいものないな…",
+          "cue": "none",
+          "from": 517,
+          "duration": 39
+        }
+      ]
+    },
+    {
+      "id": "appear",
+      "from": 1763,
+      "duration": 315,
+      "lines": [
+        {
+          "text": "と思っていたところに！",
+          "cue": "but",
+          "from": 15,
+          "duration": 38
+        },
+        {
+          "text": "欲しいスマホが現れた。",
+          "cue": "appear",
+          "from": 61,
+          "duration": 43
+        },
+        {
+          "text": "それが CMF Phone 2 Pro。",
+          "cue": "name",
+          "from": 111,
+          "duration": 65
+        },
+        {
+          "text": "現れたといっても",
+          "cue": "half",
+          "from": 183,
+          "duration": 33
+        },
+        {
+          "text": "すでに発売から半年くらい経っていた。",
+          "cue": "half2",
+          "from": 219,
+          "duration": 67
+        }
+      ]
+    },
+    {
+      "id": "spec",
+      "from": 2078,
+      "duration": 799,
+      "lines": [
+        {
+          "text": "スペックとかを調べた印象としては",
+          "cue": "start",
+          "from": 15,
+          "duration": 62
+        },
+        {
+          "text": "外観カッコイイ！！薄くて軽い",
+          "cue": "s0",
+          "from": 84,
+          "duration": 68
+        },
+        {
+          "text": "性能としても十分よさそう（ゲームとかはしないし）",
+          "cue": "s1",
+          "from": 159,
+          "duration": 105
+        },
+        {
+          "text": "1 では非対応だった FeliCa に対応しているらしい。",
+          "cue": "s2",
+          "from": 271,
+          "duration": 98
+        },
+        {
+          "text": "1 の最大の魅力だった背面カバーの取り外しが",
+          "cue": "s3",
+          "from": 376,
+          "duration": 103
+        },
+        {
+          "text": "できなくなったらしい。えー！！",
+          "cue": "s3b",
+          "from": 481,
+          "duration": 62
+        },
+        {
+          "text": "スピーカーがモノラルらしい。",
+          "cue": "s4",
+          "from": 550,
+          "duration": 46
+        },
+        {
+          "text": "そこまで重視しないけどちょっと気になるかな…",
+          "cue": "s4b",
+          "from": 598,
+          "duration": 86
+        },
+        {
+          "text": "4万円台なのでスペックのわりにかなり安い！",
+          "cue": "s5",
+          "from": 691,
+          "duration": 79
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "from": 2877,
+      "duration": 333,
+      "lines": [
+        {
+          "text": "1 で魅力的だったのは何を隠そう",
+          "cue": "one",
+          "from": 15,
+          "duration": 79
+        },
+        {
+          "text": "背面カバーの取り外し・交換機能なので、",
+          "cue": "swap",
+          "from": 96,
+          "duration": 95
+        },
+        {
+          "text": "これがなくなったのはとても悲しい。",
+          "cue": "sad",
+          "from": 193,
+          "duration": 58
+        },
+        {
+          "text": "これがあったら即決だった。",
+          "cue": "sokketsu",
+          "from": 259,
+          "duration": 46
+        }
+      ]
+    },
+    {
+      "id": "naked",
+      "from": 3210,
+      "duration": 575,
+      "lines": [
+        {
+          "text": "少し話が変わるが、",
+          "cue": "start",
+          "from": 15,
+          "duration": 41
+        },
+        {
+          "text": "スマホを裸で使うというのをやりたいと思っていた。",
+          "cue": "naked",
+          "from": 59,
+          "duration": 87
+        },
+        {
+          "text": "本体の良いデザインがケースで隠れてしまうのはもったいないし、",
+          "cue": "case",
+          "from": 152,
+          "duration": 103
+        },
+        {
+          "text": "最新技術で傷のつかないゴリラガラス！みたいなやつを",
+          "cue": "glass",
+          "from": 259,
+          "duration": 108
+        },
+        {
+          "text": "フィルムで覆ってしまうのももったいない。",
+          "cue": "film",
+          "from": 370,
+          "duration": 61
+        },
+        {
+          "text": "あと単に分厚くなるのが嫌なのと、ケースも普通に高い。",
+          "cue": "thick",
+          "from": 438,
+          "duration": 109
+        }
+      ]
+    },
+    {
+      "id": "courage",
+      "from": 3785,
+      "duration": 641,
+      "lines": [
+        {
+          "text": "普段スマホを落としたりすることはほとんどないし、",
+          "cue": "drop",
+          "from": 15,
+          "duration": 81
+        },
+        {
+          "text": "裸で使っても大丈夫なんじゃ…？と思いつつ、",
+          "cue": "ok",
+          "from": 98,
+          "duration": 96
+        },
+        {
+          "text": "これまで使ってきた10万円前後のスマホを",
+          "cue": "ten",
+          "from": 198,
+          "duration": 75
+        },
+        {
+          "text": "裸で使う勇気はなかった…",
+          "cue": "fear",
+          "from": 276,
+          "duration": 53
+        },
+        {
+          "text": "CMF Phone 2 Pro は4万円台なので比較的安く、",
+          "cue": "four",
+          "from": 346,
+          "duration": 114
+        },
+        {
+          "text": "外観のデザインの良さと薄さが魅力的。",
+          "cue": "thin",
+          "from": 463,
+          "duration": 73
+        },
+        {
+          "text": "これは裸で使うしかないのでは…！",
+          "cue": "must",
+          "from": 543,
+          "duration": 70
+        }
+      ]
+    },
+    {
+      "id": "purchase",
+      "from": 4426,
+      "duration": 427,
+      "lines": [
+        {
+          "text": "ということで、購入。",
+          "cue": "buy",
+          "from": 15,
+          "duration": 50
+        },
+        {
+          "text": "色は黒にした。",
+          "cue": "black",
+          "from": 79,
+          "duration": 29
+        },
+        {
+          "text": "オレンジも白も好きな色ではあるけど、",
+          "cue": "colors",
+          "from": 116,
+          "duration": 61
+        },
+        {
+          "text": "上下で色が分かれていない黒が一番好みだった。",
+          "cue": "best",
+          "from": 179,
+          "duration": 86
+        },
+        {
+          "text": "届いたものを開封してみると、やっぱりデザイン良い。",
+          "cue": "open",
+          "from": 273,
+          "duration": 99
+        },
+        {
+          "text": "好みです。",
+          "cue": "like",
+          "from": 378,
+          "duration": 20
+        }
+      ]
+    },
+    {
+      "id": "nits",
+      "from": 4853,
+      "duration": 575,
+      "lines": [
+        {
+          "text": "使ってみて気になった点としては",
+          "cue": "start",
+          "from": 15,
+          "duration": 54
+        },
+        {
+          "text": "机に置いて操作するとカメラの出っ張りでガタガタする",
+          "cue": "n0",
+          "from": 76,
+          "duration": 91
+        },
+        {
+          "text": "画面に指紋がつきやすい?",
+          "cue": "n1",
+          "from": 174,
+          "duration": 51
+        },
+        {
+          "text": "画面が大きいので片手での操作はしづらい。",
+          "cue": "n2",
+          "from": 232,
+          "duration": 74
+        },
+        {
+          "text": "スピーカー部分を手で塞いでしまうと音がこもる",
+          "cue": "n3",
+          "from": 314,
+          "duration": 97
+        },
+        {
+          "text": "（これは知ってた）",
+          "cue": "knew",
+          "from": 413,
+          "duration": 27
+        },
+        {
+          "text": "マイク部分を手で触れてしまうとガサガサ音が入る。",
+          "cue": "n4",
+          "from": 447,
+          "duration": 100
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 5428,
+      "duration": 521,
+      "lines": [
+        {
+          "text": "致命的な問題は今のところない。",
+          "cue": "fine",
+          "from": 15,
+          "duration": 62
+        },
+        {
+          "text": "なにより好みのデザインで",
+          "cue": "design",
+          "from": 84,
+          "duration": 47
+        },
+        {
+          "text": "もともとやりたかった裸運用ができているので、",
+          "cue": "naked",
+          "from": 133,
+          "duration": 82
+        },
+        {
+          "text": "非常に満足。",
+          "cue": "happy",
+          "from": 218,
+          "duration": 32
+        },
+        {
+          "text": "CMF Phone 3 で背面カバーの取り外しが復活したら",
+          "cue": "three",
+          "from": 270,
+          "duration": 122
+        },
+        {
+          "text": "即買います。",
+          "cue": "buy",
+          "from": 398,
+          "duration": 41
+        }
+      ]
+    }
+  ]
+}

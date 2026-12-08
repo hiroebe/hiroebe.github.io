@@ -1,0 +1,168 @@
+{
+  "title": "徳島 vs 新潟 感想",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 2377,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 222,
+      "lines": [
+        {
+          "text": "明治安田Ｊ２・Ｊ３百年構想リーグ 第2節 徳島 vs 新潟",
+          "cue": "card",
+          "from": 15,
+          "duration": 178
+        }
+      ]
+    },
+    {
+      "id": "m2a",
+      "from": 222,
+      "duration": 610,
+      "lines": [
+        {
+          "text": "惨敗。",
+          "cue": "lost",
+          "from": 15,
+          "duration": 18
+        },
+        {
+          "text": "内容はスコアほどの惨敗ではなかった気がする。勝ってもいないが。",
+          "cue": "score",
+          "from": 45,
+          "duration": 121
+        },
+        {
+          "text": "序盤は相手ボールを前のほうで引っ掛けるシーンが多くて、",
+          "cue": "hook",
+          "from": 172,
+          "duration": 94
+        },
+        {
+          "text": "そこらへんのチャンスを活かせていれば",
+          "cue": "chance",
+          "from": 269,
+          "duration": 58
+        },
+        {
+          "text": "結果は違ったかもしれない。",
+          "cue": "if",
+          "from": 330,
+          "duration": 49
+        },
+        {
+          "text": "ある程度の点差がついてしまうと、",
+          "cue": "snow",
+          "from": 386,
+          "duration": 56
+        },
+        {
+          "text": "それによってさらに一方的な展開になるみたいなことは",
+          "from": 445,
+          "duration": 97
+        },
+        {
+          "text": "まああるので仕方ない。",
+          "from": 545,
+          "duration": 37
+        }
+      ]
+    },
+    {
+      "id": "m2b",
+      "from": 832,
+      "duration": 1545,
+      "lines": [
+        {
+          "text": "石山青空は長い時間見るのが初めてだったが、",
+          "cue": "ishi",
+          "from": 15,
+          "duration": 117
+        },
+        {
+          "text": "ボールタッチが柔らかくてアイディアもあっていいなと思った。",
+          "cue": "soft",
+          "from": 135,
+          "duration": 89
+        },
+        {
+          "text": "2失点目のシーンはやってしまったなあという感じだったが、",
+          "cue": "goof",
+          "from": 231,
+          "duration": 109
+        },
+        {
+          "text": "縦パスを引き出してあれこれするのが仕事な以上、",
+          "cue": "job",
+          "from": 342,
+          "duration": 82
+        },
+        {
+          "text": "一定は仕方ない。",
+          "from": 427,
+          "duration": 35
+        },
+        {
+          "text": "その分いっぱいチャンスを作ってほしい。",
+          "cue": "more",
+          "from": 469,
+          "duration": 79
+        },
+        {
+          "text": "岩尾が後ろから倒したシーンはイエローだろ😠",
+          "cue": "yellow",
+          "from": 555,
+          "duration": 91
+        },
+        {
+          "text": "前節最高だったバウマンは今日は最高にはなれず…",
+          "cue": "fall",
+          "from": 653,
+          "duration": 104
+        },
+        {
+          "text": "2失点目はポジショニングが悪かった感？",
+          "cue": "pos",
+          "from": 765,
+          "duration": 87
+        },
+        {
+          "text": "ファーのシュートコースを空けるなという話はあるかもしれないが。",
+          "cue": "far",
+          "from": 859,
+          "duration": 112
+        },
+        {
+          "text": "3失点目は完全にミス。今日でよかった。",
+          "cue": "miss",
+          "from": 978,
+          "duration": 90
+        },
+        {
+          "text": "ミスがあったとはいえ、後半の1対1のセーブとかは流石だった。",
+          "cue": "one",
+          "from": 1075,
+          "duration": 123
+        },
+        {
+          "text": "結局は個のクオリティだよな〜と思うことが",
+          "cue": "ko",
+          "from": 1205,
+          "duration": 87
+        },
+        {
+          "text": "昨シーズンくらいから特に多くて、今日もそんな感じだった。",
+          "from": 1295,
+          "duration": 111
+        },
+        {
+          "text": "切り替えて次は勝ちましょう。",
+          "cue": "next",
+          "from": 1413,
+          "duration": 49
+        }
+      ]
+    }
+  ]
+}

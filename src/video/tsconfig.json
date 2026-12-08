@@ -1,0 +1,5 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".", "../../scripts/video"],
+  "compilerOptions": { "jsx": "react-jsx", "types": ["node", "astro/client"], "noUnusedLocals": false }
+}

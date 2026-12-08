@@ -1,0 +1,166 @@
+{
+  "title": "CockroachDB でフルスキャンを防ぐ",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 1788,
+  "scenes": [
+    {
+      "id": "problem",
+      "from": 0,
+      "duration": 364,
+      "lines": [
+        {
+          "text": "「適切なインデックスを貼っていなかったため",
+          "cue": "noindex",
+          "from": 15,
+          "duration": 69
+        },
+        {
+          "text": "クエリがフルスキャンになっていた」",
+          "cue": "scan",
+          "from": 87,
+          "duration": 51
+        },
+        {
+          "text": "というのを防ぐためのアプローチとして、",
+          "from": 141,
+          "duration": 64
+        },
+        {
+          "text": "開発時はフルスキャンになるようなクエリを",
+          "cue": "again",
+          "from": 207,
+          "duration": 71
+        },
+        {
+          "text": "エラーにさせるという方法がある。",
+          "cue": "error",
+          "from": 280,
+          "duration": 55
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "from": 364,
+      "duration": 258,
+      "lines": [
+        {
+          "text": "誰も使っていないサービスを作っているので、",
+          "cue": "nobody",
+          "from": 15,
+          "duration": 74
+        },
+        {
+          "text": "実用上はフルスキャンだろうが何だろうが",
+          "cue": "whatever",
+          "from": 92,
+          "duration": 101
+        },
+        {
+          "text": "問題ないのだけど。",
+          "from": 195,
+          "duration": 34
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "from": 622,
+      "duration": 534,
+      "lines": [
+        {
+          "text": "結論、以下の2つの Session Variable を設定すればよい。",
+          "cue": "two",
+          "from": 15,
+          "duration": 113
+        },
+        {
+          "text": "large_full_scan_rows のほうは",
+          "cue": "large",
+          "from": 135,
+          "duration": 52
+        },
+        {
+          "text": "v24.3 からデフォルト値が 0 になったようなので、",
+          "cue": "ver",
+          "from": 190,
+          "duration": 115
+        },
+        {
+          "text": "これ以降のバージョンでは指定不要。",
+          "cue": "skip",
+          "from": 307,
+          "duration": 55
+        },
+        {
+          "text": "これでフルスキャンになるクエリを実行しようとすると",
+          "cue": "run",
+          "from": 369,
+          "duration": 85
+        },
+        {
+          "text": "エラーが発生するようになる。",
+          "cue": "err",
+          "from": 456,
+          "duration": 49
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "from": 1156,
+      "duration": 381,
+      "lines": [
+        {
+          "text": "個人的には Go のアプリケーションのエントリーポイントを",
+          "cue": "entry",
+          "from": 15,
+          "duration": 104
+        },
+        {
+          "text": "本番用とローカル開発用で分けていて、",
+          "cue": "split",
+          "from": 121,
+          "duration": 73
+        },
+        {
+          "text": "ローカル開発用のエントリーポイントで",
+          "cue": "local",
+          "from": 197,
+          "duration": 69
+        },
+        {
+          "text": "これらの Session Variable を設定するようにしている。",
+          "cue": "code",
+          "from": 268,
+          "duration": 85
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "from": 1537,
+      "duration": 251,
+      "lines": [
+        {
+          "text": "フルスキャンじゃないから OK というわけではないけど、",
+          "cue": "ok",
+          "from": 15,
+          "duration": 79
+        },
+        {
+          "text": "アプローチの1つとして。",
+          "cue": "one",
+          "from": 96,
+          "duration": 42
+        },
+        {
+          "text": "おわり",
+          "cue": "fin",
+          "from": 153,
+          "duration": 16
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "title": "新潟 vs 高知 感想",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 2575,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 220,
+      "lines": [
+        {
+          "text": "明治安田Ｊ２・Ｊ３百年構想リーグ 第5節 新潟 vs 高知",
+          "cue": "card",
+          "from": 15,
+          "duration": 177
+        }
+      ]
+    },
+    {
+      "id": "m5a",
+      "from": 220,
+      "duration": 1180,
+      "lines": [
+        {
+          "text": "ホーム開幕戦。",
+          "cue": "home",
+          "from": 15,
+          "duration": 33
+        },
+        {
+          "text": "同点で後半終了のち、PK 戦で負け。",
+          "cue": "pk",
+          "from": 53,
+          "duration": 96
+        },
+        {
+          "text": "前半はこれまでの試合の悪いところそのままという感じで、",
+          "cue": "bad",
+          "from": 157,
+          "duration": 101
+        },
+        {
+          "text": "全くボール保持できないまま終始押されて2失点。",
+          "cue": "two",
+          "from": 261,
+          "duration": 87
+        },
+        {
+          "text": "高知はかなり上手かった。",
+          "cue": "kochi",
+          "from": 355,
+          "duration": 44
+        },
+        {
+          "text": "あと三門がまだ元気そうでなにより。",
+          "cue": "mikado",
+          "from": 406,
+          "duration": 82
+        },
+        {
+          "text": "後半開始から若月と奥村に代わって小野とシマブクが入って、",
+          "cue": "sub",
+          "from": 495,
+          "duration": 143
+        },
+        {
+          "text": "かなりリズムが良くなった。",
+          "cue": "rhythm",
+          "from": 640,
+          "duration": 43
+        },
+        {
+          "text": "小野は縦パスも引き出せるし、",
+          "cue": "ono",
+          "from": 691,
+          "duration": 51
+        },
+        {
+          "text": "今日は下がって受けてチャンスメイクをするシーンが多かった。",
+          "from": 744,
+          "duration": 90
+        },
+        {
+          "text": "どっちにしても、ああいうのは小野が個人的にやっているのであって、",
+          "cue": "alone",
+          "from": 841,
+          "duration": 116
+        },
+        {
+          "text": "チームでの狙いがあるわけではないんだろうなあという感じ。",
+          "from": 959,
+          "duration": 92
+        },
+        {
+          "text": "シマブクはボールを持ったら相手につっかけていけるのが良い。",
+          "cue": "shima",
+          "from": 1059,
+          "duration": 93
+        }
+      ]
+    },
+    {
+      "id": "m5b",
+      "from": 1400,
+      "duration": 660,
+      "lines": [
+        {
+          "text": "2点差を追いついたのは非常によかった。",
+          "cue": "draw",
+          "from": 15,
+          "duration": 69
+        },
+        {
+          "text": "慣れない左 SB をやりながら 1G1A の新井泰貴 👏",
+          "cue": "arai",
+          "from": 91,
+          "duration": 143
+        },
+        {
+          "text": "モラエスはプレースタイルとは裏腹に",
+          "cue": "head",
+          "from": 242,
+          "duration": 63
+        },
+        {
+          "text": "ヘディングでも点を取れてすごい。",
+          "from": 307,
+          "duration": 49
+        },
+        {
+          "text": "あとはバウマンのセービングも流石だった。",
+          "cue": "save",
+          "from": 363,
+          "duration": 66
+        },
+        {
+          "text": "後半のカウンターのシーンでの片手セーブはシビれました。",
+          "cue": "hand",
+          "from": 436,
+          "duration": 93
+        },
+        {
+          "text": "PK 戦はあってないようなものなので気にしない。",
+          "cue": "forget",
+          "from": 535,
+          "duration": 96
+        }
+      ]
+    },
+    {
+      "id": "m5c",
+      "from": 2060,
+      "duration": 515,
+      "lines": [
+        {
+          "text": "小野とシマブク（あと落合）あたりが出ると",
+          "cue": "rank",
+          "from": 15,
+          "duration": 77
+        },
+        {
+          "text": "リズムが良くなるのがわかったとして、",
+          "from": 95,
+          "duration": 60
+        },
+        {
+          "text": "じゃあ彼らの序列を上げれば解決かというと、",
+          "cue": "rank1",
+          "from": 157,
+          "duration": 75
+        },
+        {
+          "text": "そう単純な問題でもない気もする。",
+          "cue": "rank2",
+          "from": 235,
+          "duration": 62
+        },
+        {
+          "text": "次のスタメンがどうなるのか気になるところ…",
+          "cue": "line",
+          "from": 304,
+          "duration": 84
+        },
+        {
+          "text": "次もがんばりましょう。",
+          "cue": "next",
+          "from": 395,
+          "duration": 38
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+ "title": "proto3 の optional ラベルは optional なフィールドにつけるものではない",
+ "speaker": 8,
+ "scenes": [
+  {"id":"title","lines":[
+   {"text":"proto3 の optional ラベルは","say":"プロトスリーの、オプショナルラベルは、","cue":"t1","pause":0.1},
+   {"text":"optional なフィールドにつけるものではない","say":"オプショナルなフィールドにつけるものではない。","cue":"t2"},
+   {"text":"釣りっぽいタイトルを書いた。","say":"つりっぽいタイトルを書いた。","cue":"bait"},
+   {"text":"もう少しちゃんと書くと、","cue":"proper","pause":0.1},
+   {"text":"optional なフィールドだけにつけるのが推奨ではない という話。","say":"オプショナルなフィールドだけにつけるのが推奨ではない、という話。","cue":"only"}
+  ]},
+  {"id":"history","lines":[
+   {"text":"Protocol Buffers の proto3 には optional というラベルがある。","say":"プロトコルバッファーズのプロトスリーには、オプショナルというラベルがある。","cue":"label"},
+   {"text":"optional ラベルというだけあって","say":"オプショナルラベルというだけあって、","cue":"want","pause":0.1},
+   {"text":"optional なフィールドにつけたくなるが、","say":"オプショナルなフィールドにつけたくなるが、","cue":"attach","pause":0.1},
+   {"text":"公式ドキュメントの説明を読むとそうでもないというのがわかる。","cue":"doc"}
+  ]},
+  {"id":"implicit","lines":[
+   {"text":"つまり optional ラベルをつけない場合は","say":"つまり、オプショナルラベルをつけない場合は、","cue":"nolabel","pause":0.1},
+   {"text":"implicit という扱いになり、","say":"インプリシットという扱いになり、","cue":"implicit","pause":0.1},
+   {"text":"この場合は primitive 型のフィールドに","say":"この場合は、プリミティブ型のフィールドに、","cue":"prim","pause":0.1},
+   {"text":"デフォルト値（ゼロ値）が入っているのか、","say":"デフォルト値、ゼロチが入っているのか、","cue":"zero","pause":0.1},
+   {"text":"フィールドがそもそもセットされていないのかが","say":"フィールドがそもそもセットされていないのかが、","cue":"unset","pause":0.1},
+   {"text":"区別できない。","cue":"same","pause":0.6}
+  ]},
+  {"id":"explicit","lines":[
+   {"text":"optional ラベルをつけることで、","say":"オプショナルラベルをつけることで、","cue":"add","pause":0.1},
+   {"text":"フィールドが明示的にセットされているかどうかを","cue":"check","pause":0.1},
+   {"text":"区別できるようになる。","cue":"diff","pause":0.6}
+  ]},
+  {"id":"all","lines":[
+   {"text":"公式ドキュメントでは、primitive 型のフィールドには","say":"公式ドキュメントでは、プリミティブ型のフィールドには、","cue":"doc","pause":0.1},
+   {"text":"常に optional ラベルをつけることが推奨されている","say":"常に、オプショナルラベルをつけることが推奨されている。","cue":"always"},
+   {"text":"ということで、optional ラベルは","say":"ということで、オプショナルラベルは、","cue":"so","pause":0.1},
+   {"text":"optional なフィールドにつけるべしというものではなく、","say":"オプショナルなフィールドにつけるべしというものではなく、","cue":"not","pause":0.1},
+   {"text":"primitive 型のフィールドには基本的に全部つけるべし","say":"プリミティブ型のフィールドには、基本的に全部つけるべし、","cue":"every","pause":0.1},
+   {"text":"ということになる。","cue":"concl"}
+  ]},
+  {"id":"editions","lines":[
+   {"text":"ちなみに余談だが、proto2, proto3 に加えて","say":"ちなみに余談だが、プロトツー、プロトスリーに加えて、","cue":"p23","pause":0.1},
+   {"text":"Protobuf Editions なるものがあるのを今回初めて知った。","say":"プロトバフエディションズなるものがあるのを、今回初めて知った。","cue":"ed"},
+   {"text":"proto2, proto3 の後継らしいので、要キャッチアップ。","say":"プロトツー、プロトスリーの後継らしいので、ヨウキャッチアップ。","cue":"catch"}
+  ]}
+ ]
+}

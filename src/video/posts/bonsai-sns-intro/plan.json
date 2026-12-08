@@ -1,0 +1,101 @@
+{
+ "title": "Bonsai SNS の紹介", "speaker": 8,
+ "scenes": [
+  {"id":"intro","lines":[
+   {"text":"趣味で Bonsai SNS という","say":"趣味で、ボンサイエスエヌエスという","cue":"name","pause":0.1},
+   {"text":"Web サービスを開発しているのでその紹介。","say":"ウェブサービスを開発しているので、その紹介。"},
+   {"text":"いわゆる Twitter クローンで、","say":"いわゆるツイッタークローンで、","cue":"clone","pause":0.1},
+   {"text":"一般に公開するサービスとして","pause":0.1},
+   {"text":"特に目新しい機能があったりするわけではない。"},
+   {"text":"自分の気になっている技術などを","cue":"lab","pause":0.1},
+   {"text":"好き勝手に試す実験場になっている。","cue":"try"}
+  ]},
+  {"id":"feature","lines":[
+   {"text":"PWA (Progressive Web App) として提供していて、","say":"ピーダブリューエー、プログレッシブウェブアップとして提供していて、","cue":"pwa","pause":0.1},
+   {"text":"モバイル端末でインストールすることで、","cue":"install","pause":0.1},
+   {"text":"できるだけネイティブアプリに近い","cue":"rich","pause":0.1},
+   {"text":"リッチな体験ができるように目指している。"},
+   {"text":"あと特徴としてはパスキーを使った認証を採用していて、","cue":"passkey","pause":0.1},
+   {"text":"パスワードによる認証は提供していない。","cue":"nopw"},
+   {"text":"パスワードレス。","cue":"less"}
+  ]},
+  {"id":"why-name","lines":[
+   {"text":"ちなみに Bonsai SNS という名前は、","say":"ちなみに、ボンサイエスエヌエスという名前は、","cue":"why","pause":0.1},
+   {"text":"筆者が趣味としてコツコツ開発している様子を","cue":"grow","pause":0.1},
+   {"text":"盆栽に見立てて名付けたもの。","cue":"bonsai"},
+   {"text":"盆栽を投稿する SNS というわけではない。","say":"盆栽を投稿するエスエヌエスというわけではない。","cue":"not"}
+  ]},
+  {"id":"title-stack","lines":[
+   {"text":"技術構成"}
+  ]},
+  {"id":"stack","lines":[
+   {"text":"フロントエンドは React Router v7 の SPA モードを使っていて、","say":"フロントエンドは、リアクトルーター、ブイセブンの、エスピーエーモードを使っていて、","cue":"front","pause":0.1},
+   {"text":"バックエンドとの通信には GraphQL と Connect を採用している。","say":"バックエンドとの通信には、グラフキューエルとコネクトを採用している。","cue":"comm"},
+   {"text":"バックエンドは Go で書いていて、","say":"バックエンドはゴーで書いていて、","cue":"go","pause":0.1},
+   {"text":"パスキー (WebAuthn) による認証は","say":"パスキーによる認証は","cue":"auth","pause":0.1},
+   {"text":"go-webauthn を使って自前で実装している。","say":"ゴーウェブオースンを使って自前で実装している。"},
+   {"text":"OAuth 2.0 サーバーの構築には ory/hydra を使用している。","say":"オーオースにーてんゼロサーバーの構築には、オリーハイドラを使用している。","cue":"hydra"},
+   {"text":"画像の配信には imgproxy を使っている。","say":"画像の配信には、イメージプロキシを使っている。","cue":"img"}
+  ]},
+  {"id":"title-graphql","lines":[
+   {"text":"Why GraphQL?","say":"ホワイ、グラフキューエル？"}
+  ]},
+  {"id":"graphql","lines":[
+   {"text":"GraphQL のスタイルに乗ることで","say":"グラフキューエルのスタイルに乗ることで","cue":"style","pause":0.1},
+   {"text":"フロントエンドの実装が楽になるのが良い。"},
+   {"text":"適切な ID をつけて適切なレスポンスを返せば","say":"適切なアイディーをつけて適切なレスポンスを返せば","cue":"id","pause":0.1},
+   {"text":"Apollo Client がキャッシュという名の状態管理をやってくれるし、","say":"アポロクライアントが、キャッシュという名の状態管理をやってくれるし、","cue":"cache","pause":0.2},
+   {"text":"コンポーネント単位で Fragment を定義することで","say":"コンポーネント単位でフラグメントを定義することで","cue":"frag","pause":0.1},
+   {"text":"ViewModel にあたるものが生成される。","say":"ビューモデルにあたるものが生成される。","cue":"vm"}
+  ]},
+  {"id":"title-connect","lines":[
+   {"text":"Why Connect?","say":"ホワイ、コネクト？"}
+  ]},
+  {"id":"connect","lines":[
+   {"text":"過去に gRPC-Web を見て","say":"過去にジーアールピーシーウェブを見て","cue":"grpc","pause":0.1},
+   {"text":"「なんか思ったのと違う…」となった経験があったので、","cue":"hmm","pause":0.1},
+   {"text":"Connect for Web を見て","say":"コネクトフォーウェブを見て","cue":"conn","pause":0.1},
+   {"text":"「欲しかったやつ！」と思って採用した。","cue":"want"},
+   {"text":"もともとは全部 Connect でやっていたが、","say":"もともとは全部コネクトでやっていたが、","cue":"all","pause":0.1},
+   {"text":"途中で GraphQL を使いたくなったので、","say":"途中でグラフキューエルを使いたくなったので、","pause":0.1},
+   {"text":"大部分は GraphQL に移行した。","say":"大部分はグラフキューエルに移行した。","cue":"move"},
+   {"text":"とはいえ一部で引き続き使っていて、","cue":"rest","pause":0.1},
+   {"text":"WebAuthn、Web Push あたりに関連する API は","say":"ウェブオースン、ウェブプッシュあたりに関連するエーピーアイは","cue":"two","pause":0.1},
+   {"text":"Connect で実装している。","say":"コネクトで実装している。"}
+  ]},
+  {"id":"title-pwa","lines":[
+   {"text":"Why PWA?","say":"ホワイ、ピーダブリューエー？"}
+  ]},
+  {"id":"pwa","lines":[
+   {"text":"単にネイティブアプリを作って公開するパワーがないから。","cue":"power"},
+   {"text":"Flutter である程度動くものを作ったことはあるので","say":"フラッターである程度動くものを作ったことはあるので","cue":"flutter","pause":0.1},
+   {"text":"実装はなんとかなるかもしれないが、","pause":0.1},
+   {"text":"Apple Developer Program の費用をケチっているというのもあり、","say":"アップルデベロッパープログラムの費用をケチっているというのもあり、","cue":"apple","pause":0.1},
+   {"text":"そのあたり含めてパワーが足りない。","cue":"lack"},
+   {"text":"あとは Web の新しめの技術を駆使して","say":"あとは、ウェブのあたらしめの技術を駆使して","cue":"web","pause":0.1},
+   {"text":"リッチな体験を作るのが楽しいというのもある。","cue":"fun"}
+  ]},
+  {"id":"title-deploy","lines":[
+   {"text":"デプロイ構成"},
+   {"text":"こんな感じ。"}
+  ]},
+  {"id":"deploy","lines":[
+   {"text":"CDN として Cloudflare CDN を使っていて、","say":"シーディーエヌとして、クラウドフレアシーディーエヌを使っていて、","cue":"cdn","pause":0.1},
+   {"text":"フロントエンドの静的ファイルは Cloudflare Workers で配信している。","say":"フロントエンドの静的ファイルは、クラウドフレアワーカーズで配信している。","cue":"workers"},
+   {"text":"バックエンドは Cloud Run に2つのサービスを立てていて、","say":"バックエンドは、クラウドランに2つのサービスを立てていて、","cue":"run","pause":0.1},
+   {"text":"1つは GraphQL と Connect の API サーバーに","say":"1つは、グラフキューエルとコネクトのエーピーアイサーバーに","cue":"api","pause":0.1},
+   {"text":"ory/hydra をサイドカーとしてくっつけているもの、","say":"オリーハイドラをサイドカーとしてくっつけているもの、","cue":"hydra","pause":0.1},
+   {"text":"もう1つは imgproxy のサーバー。","say":"もう1つは、イメージプロキシのサーバー。","cue":"img"},
+   {"text":"ユーザーが投稿した画像の保存には Cloud Storage を使っている。","say":"ユーザーが投稿した画像の保存には、クラウドストレージを使っている。","cue":"gcs"},
+   {"text":"データベースは CockroachDB Serverless を採用している。","say":"データベースは、コックローチディービー、サーバーレスを採用している。","cue":"cdb"},
+   {"text":"名前はアレだが無料枠が大きくてありがたい。","cue":"free"},
+   {"text":"あとは図には入れていないが IaC として Terraform、","say":"あとは図には入れていないが、アイエーシーとしてテラフォーム、","cue":"tf","pause":0.1},
+   {"text":"CI/CD として GitHub Actions を使っている。","say":"シーアイシーディーとして、ギットハブアクションズを使っている。","cue":"ga"}
+  ]},
+  {"id":"end","lines":[
+   {"text":"とりあえず今回はここまで。","cue":"stop"},
+   {"text":"いくつか個々の話題については","cue":"topics","pause":0.1},
+   {"text":"別の記事で書いていくつもり。"}
+  ]}
+ ]
+}

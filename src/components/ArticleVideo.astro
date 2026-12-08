@@ -1,0 +1,40 @@
+---
+// 記事の冒頭に置く動画の表紙。押すまで中身は読み込まない (src/video/embed.ts)
+import { playLabel } from '../video/cover';
+import { defaultTheme } from '../video/kit';
+import type { VideoDef } from '../video/Movie';
+import css from '../video/player.css?raw';
+import type { Timing } from '../video/types';
+
+interface Props {
+	id: string;
+}
+const { id } = Astro.props;
+
+const scenes = import.meta.glob<VideoDef>('../video/posts/*/scenes.tsx', { import: 'default' });
+const timings = import.meta.glob<Timing>('../video/posts/*/timing.json', { import: 'default' });
+const def = await scenes[`../video/posts/${id}/scenes.tsx`]();
+const timing = await timings[`../video/posts/${id}/timing.json`]();
+const { paper, ink, line, font } = { ...defaultTheme, ...def.theme };
+---
+
+<!-- 固定中は動画の本来の位置がわからないので、直前に目印を置く -->
+<div></div>
+<div data-article-video={id} style="position: relative; top: 0; z-index: 10">
+	<!-- 記事の CSS と互いに影響しないように Shadow DOM に入れる。中の HTML は player.tsx の再生前と同じもの -->
+	<template shadowrootmode="open">
+		<style is:inline set:html={css}></style>
+		<div id="app" style={`all: initial; display: block; --paper: ${paper}; --ink: ${ink}; --line: ${line}; --font: ${font}`}>
+			<div class="root">
+				<div class="player">
+					<button class="cover"><span class="title">{timing.title}</span><span class="start">{playLabel(timing)}</span></button>
+				</div>
+				<div class="bar"><span>{timing.credit}</span></div>
+			</div>
+		</div>
+	</template>
+</div>
+
+<script>
+	import '../video/embed';
+</script>

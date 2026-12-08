@@ -1,0 +1,211 @@
+{
+  "title": "proto3 の optional ラベルは optional なフィールドにつけるものではない",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 2473,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 399,
+      "lines": [
+        {
+          "text": "proto3 の optional ラベルは",
+          "cue": "t1",
+          "from": 15,
+          "duration": 68
+        },
+        {
+          "text": "optional なフィールドにつけるものではない",
+          "cue": "t2",
+          "from": 86,
+          "duration": 66
+        },
+        {
+          "text": "釣りっぽいタイトルを書いた。",
+          "cue": "bait",
+          "from": 159,
+          "duration": 44
+        },
+        {
+          "text": "もう少しちゃんと書くと、",
+          "cue": "proper",
+          "from": 210,
+          "duration": 39
+        },
+        {
+          "text": "optional なフィールドだけにつけるのが推奨ではない という話。",
+          "cue": "only",
+          "from": 252,
+          "duration": 119
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "from": 399,
+      "duration": 390,
+      "lines": [
+        {
+          "text": "Protocol Buffers の proto3 には optional というラベルがある。",
+          "cue": "label",
+          "from": 15,
+          "duration": 119
+        },
+        {
+          "text": "optional ラベルというだけあって",
+          "cue": "want",
+          "from": 141,
+          "duration": 54
+        },
+        {
+          "text": "optional なフィールドにつけたくなるが、",
+          "cue": "attach",
+          "from": 198,
+          "duration": 60
+        },
+        {
+          "text": "公式ドキュメントの説明を読むとそうでもないというのがわかる。",
+          "cue": "doc",
+          "from": 261,
+          "duration": 101
+        }
+      ]
+    },
+    {
+      "id": "implicit",
+      "from": 789,
+      "duration": 457,
+      "lines": [
+        {
+          "text": "つまり optional ラベルをつけない場合は",
+          "cue": "nolabel",
+          "from": 15,
+          "duration": 78
+        },
+        {
+          "text": "implicit という扱いになり、",
+          "cue": "implicit",
+          "from": 96,
+          "duration": 56
+        },
+        {
+          "text": "この場合は primitive 型のフィールドに",
+          "cue": "prim",
+          "from": 154,
+          "duration": 81
+        },
+        {
+          "text": "デフォルト値（ゼロ値）が入っているのか、",
+          "cue": "zero",
+          "from": 238,
+          "duration": 77
+        },
+        {
+          "text": "フィールドがそもそもセットされていないのかが",
+          "cue": "unset",
+          "from": 317,
+          "duration": 71
+        },
+        {
+          "text": "区別できない。",
+          "cue": "same",
+          "from": 391,
+          "duration": 27
+        }
+      ]
+    },
+    {
+      "id": "explicit",
+      "from": 1246,
+      "duration": 227,
+      "lines": [
+        {
+          "text": "optional ラベルをつけることで、",
+          "cue": "add",
+          "from": 15,
+          "duration": 50
+        },
+        {
+          "text": "フィールドが明示的にセットされているかどうかを",
+          "cue": "check",
+          "from": 68,
+          "duration": 79
+        },
+        {
+          "text": "区別できるようになる。",
+          "cue": "diff",
+          "from": 149,
+          "duration": 39
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "from": 1473,
+      "duration": 540,
+      "lines": [
+        {
+          "text": "公式ドキュメントでは、primitive 型のフィールドには",
+          "cue": "doc",
+          "from": 15,
+          "duration": 100
+        },
+        {
+          "text": "常に optional ラベルをつけることが推奨されている",
+          "cue": "always",
+          "from": 117,
+          "duration": 101
+        },
+        {
+          "text": "ということで、optional ラベルは",
+          "cue": "so",
+          "from": 226,
+          "duration": 65
+        },
+        {
+          "text": "optional なフィールドにつけるべしというものではなく、",
+          "cue": "not",
+          "from": 293,
+          "duration": 80
+        },
+        {
+          "text": "primitive 型のフィールドには基本的に全部つけるべし",
+          "cue": "every",
+          "from": 376,
+          "duration": 104
+        },
+        {
+          "text": "ということになる。",
+          "cue": "concl",
+          "from": 483,
+          "duration": 28
+        }
+      ]
+    },
+    {
+      "id": "editions",
+      "from": 2013,
+      "duration": 460,
+      "lines": [
+        {
+          "text": "ちなみに余談だが、proto2, proto3 に加えて",
+          "cue": "p23",
+          "from": 15,
+          "duration": 115
+        },
+        {
+          "text": "Protobuf Editions なるものがあるのを今回初めて知った。",
+          "cue": "ed",
+          "from": 132,
+          "duration": 113
+        },
+        {
+          "text": "proto2, proto3 の後継らしいので、要キャッチアップ。",
+          "cue": "catch",
+          "from": 252,
+          "duration": 125
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "title": "新潟 vs 富山 感想",
+  "credit": "VOICEVOX:春日部つむぎ",
+  "duration": 2535,
+  "scenes": [
+    {
+      "id": "title",
+      "from": 0,
+      "duration": 221,
+      "lines": [
+        {
+          "text": "明治安田Ｊ２・Ｊ３百年構想リーグ 第7節 新潟 vs 富山",
+          "cue": "card",
+          "from": 15,
+          "duration": 178
+        }
+      ]
+    },
+    {
+      "id": "loss",
+      "from": 221,
+      "duration": 130,
+      "lines": [
+        {
+          "text": "あああああああ",
+          "cue": "scream",
+          "from": 15,
+          "duration": 23
+        },
+        {
+          "text": "敗戦。",
+          "cue": "lost",
+          "from": 49,
+          "duration": 18
+        },
+        {
+          "text": "悔しい〜〜〜〜",
+          "cue": "kuyashii",
+          "from": 78,
+          "duration": 23
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "from": 351,
+      "duration": 414,
+      "lines": [
+        {
+          "text": "前半の内容は正直そこまで悪いとは思わなかったが、",
+          "cue": "flow",
+          "from": 15,
+          "duration": 100
+        },
+        {
+          "text": "結果的には3点差をつけられて最悪の前半だった。",
+          "cue": "three",
+          "from": 117,
+          "duration": 97
+        },
+        {
+          "text": "あれをバックパスとるのは",
+          "cue": "back",
+          "from": 222,
+          "duration": 41
+        },
+        {
+          "text": "客観的に見てもだいぶ厳しい気がする。",
+          "cue": "harsh",
+          "from": 266,
+          "duration": 72
+        },
+        {
+          "text": "せめてあれがなければなぁ",
+          "cue": "if",
+          "from": 344,
+          "duration": 42
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "from": 765,
+      "duration": 219,
+      "lines": [
+        {
+          "text": "後半、舩木とモラエスが入って",
+          "cue": "in",
+          "from": 15,
+          "duration": 70
+        },
+        {
+          "text": "かなり押し込めるようになった。",
+          "cue": "push",
+          "from": 87,
+          "duration": 47
+        },
+        {
+          "text": "舩木素晴らしい。",
+          "cue": "funaki",
+          "from": 141,
+          "duration": 49
+        }
+      ]
+    },
+    {
+      "id": "onishi",
+      "from": 984,
+      "duration": 318,
+      "lines": [
+        {
+          "text": "あと大西は加入して初めて? 持ち味を出せていた。",
+          "cue": "shine",
+          "from": 15,
+          "duration": 123
+        },
+        {
+          "text": "ああいうタイプのプレーをすることは",
+          "cue": "type",
+          "from": 145,
+          "duration": 55
+        },
+        {
+          "text": "なんとなく知っていたので、ようやくという感じ。",
+          "cue": "finally",
+          "from": 202,
+          "duration": 87
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "from": 1302,
+      "duration": 509,
+      "lines": [
+        {
+          "text": "大西はかなり効いていたので、",
+          "cue": "effective",
+          "from": 15,
+          "duration": 51
+        },
+        {
+          "text": "早い段階で交代させたのはちょっともったいない気がした。",
+          "cue": "out",
+          "from": 69,
+          "duration": 95
+        },
+        {
+          "text": "小野も下がって受けるのが好きとはいえ",
+          "cue": "drop",
+          "from": 171,
+          "duration": 72
+        },
+        {
+          "text": "初めからボランチにおいてもあまり活きないと思っているので、",
+          "cue": "volante",
+          "from": 245,
+          "duration": 109
+        },
+        {
+          "text": "そのあたり含めて交代で",
+          "cue": "both",
+          "from": 360,
+          "duration": 48
+        },
+        {
+          "text": "良い展開を自ら手放してしまった感。",
+          "cue": "lose",
+          "from": 410,
+          "duration": 71
+        }
+      ]
+    },
+    {
+      "id": "keeper",
+      "from": 1811,
+      "duration": 324,
+      "lines": [
+        {
+          "text": "バウマンも3失点したとはいえ",
+          "cue": "conceded",
+          "from": 15,
+          "duration": 53
+        },
+        {
+          "text": "流石のセービングも多かった。",
+          "cue": "save",
+          "from": 70,
+          "duration": 53
+        },
+        {
+          "text": "試合が壊れなかったのはバウマンのおかげみたいなところある。",
+          "cue": "wall",
+          "from": 130,
+          "duration": 96
+        },
+        {
+          "text": "2月の月間ベストセーブおめでとう。",
+          "cue": "award",
+          "from": 233,
+          "duration": 63
+        }
+      ]
+    },
+    {
+      "id": "ending",
+      "from": 2135,
+      "duration": 400,
+      "lines": [
+        {
+          "text": "最後まで追いつけず悔しい敗戦だったが、",
+          "cue": "chase",
+          "from": 15,
+          "duration": 75
+        },
+        {
+          "text": "そこの悔しさも含めて",
+          "cue": "include",
+          "from": 92,
+          "duration": 46
+        },
+        {
+          "text": "今日はサッカーを観たという感じでよかった。",
+          "cue": "watched",
+          "from": 141,
+          "duration": 72
+        },
+        {
+          "text": "虚無な勝利よりはよっぽど良い。",
+          "cue": "scale",
+          "from": 220,
+          "duration": 53
+        },
+        {
+          "text": "次は勝つぞ！！！！",
+          "cue": "next",
+          "from": 290,
+          "duration": 27
+        }
+      ]
+    }
+  ]
+}

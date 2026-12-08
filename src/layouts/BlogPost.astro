@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import ArticleVideo from '../components/ArticleVideo.astro';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
@@ -14,6 +15,10 @@ const { title, description, pubDate, updatedDate, tags } = Astro.props;
 const segments = Astro.url.pathname.split('/').filter(Boolean);
 const isBlogPost = segments[0] === 'blog' && segments.length >= 2;
 const ogImage = isBlogPost ? `/og/${segments[1]}.png` : undefined;
+
+// src/video/posts/<記事>/ に動画があれば、記事の冒頭に置く
+const videos = import.meta.glob('../video/posts/*/audio.m4a', { query: '?url' });
+const hasVideo = isBlogPost && `../video/posts/${segments[1]}/audio.m4a` in videos;
 ---
 
 <html lang="ja">
@@ -43,6 +48,7 @@ const ogImage = isBlogPost ? `/og/${segments[1]}.png` : undefined;
 						<div class="divider" />
 					</div>
 				<div class="prose mx-auto">
+					{hasVideo && <ArticleVideo id={segments[1]} />}
 					<slot />
 				</div>
 			</article>
